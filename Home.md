@@ -1,4 +1,4 @@
-Welcome to the IROS wiki!Join us!
+Hey Join us!
 
 We are looking for passionate participants to rise IR-OS.
 
