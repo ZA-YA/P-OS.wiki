@@ -1,7 +1,3 @@
-Hey Join us!
-
-We are looking for passionate participants to rise P-OS.
-
-Please see following link and select your team : https://github.com/ir-os/IROS/wiki/IR-OS-Development-Teams
-
-Write us : admin [ at ] p-os.org
+We are using GitBooks Tool for Documentation. 
+Please see and read it : 
+https://p-os.gitbooks.io/p-os/content/
