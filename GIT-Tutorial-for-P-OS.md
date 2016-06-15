@@ -112,3 +112,13 @@ You might push your local changes to remote before but you might do additional c
 
     > git push origin <LOCAL>:<REMOTE> --force
 
+
+------
+
+Now, your changes are in remote and you can create a Pull Request in GithHub GUI from your remote branch to master branch. 
+
+### 4. Code Review ARs. 
+P-OS uses Code Collaborator tool to review code changes in Pull Request. Developer have to fix code review bugs and commands. When developer fixed all of them, 
+ a. Commits changes first in local branch (Section 3)
+ b. Push commit which includes fixes to remote branch. **[IMP]** Please do not squash commits until code review completed. 
+ c. When fixes pushed to remote, Code Collaborator tool automatically updates code review and shows changes. If reviewers do not agree with changes or they added new bugs/comments, developer should repeat step from a until review is completed. 
