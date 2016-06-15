@@ -126,7 +126,7 @@ P-OS uses Code Collaborator tool to review code changes in Pull Request. Develop
 * e. After squash, you have a final and clean commit, and just push your commit using to remote using --force parameters if you squashed. 
 
 
-    > git push origin <LOCAL>:<REMOTE> --force
+    > git push origin < LOCAL >:< REMOTE > --force
 
 ----
 
