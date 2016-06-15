@@ -99,10 +99,15 @@ Your commits are merged into single commit.
 
 ### 4. Push Your Local Changes to Remote
 If you completed your effort, you can push your local changes to remote using _git push_ command
+But before that you need to be sure about whether if your local branch is up-to-date or not. This is because while you are developing your changes, other commits may merged to master branch and new and your commits may conflict. To solve that, you need to get all commits from remote master before push to your changes to remote. Just rebase your local branch with remote master. 
 
-**IMP **: Please select same names for local and remote branches. 
+    > git pull --rebase origin master
+
+In that case, you may see conflicts so you have to solve conflicts (you can use some tools to solve conflicts e.g. mergetool). After conflicts is cleaned you can push your code to remote. 
 
     > git push origin <LOCAL_BRANCH_NAME>:<REMOTE_BRANCH_NAME>
+
+**IMP **: Please select same names for local and remote branches. 
 
 Example, if you push T-37 branch to remote, you need to use _git push origin T-37:T-37_
 
