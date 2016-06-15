@@ -76,5 +76,22 @@ For our example, we have three commits so command should be
 
 When you call this command, git opens a window. 
 
-<img src="https://drive.google.com/a/muratcakmak.net/file/d/0ByHapNkRMWToWFh3cjY0YjZyWjg/view?pref=2&pli=1" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." />
-![Squash 1](https://drive.google.com/a/muratcakmak.net/file/d/0ByHapNkRMWToWFh3cjY0YjZyWjg/view?pref=2&pli=1)
+![](https://drive.google.com/file/d/0ByHapNkRMWToWFh3cjY0YjZyWjg/view?usp=sharing)
+
+In that window, you will see your commits. In that editor, type 'i' to pass edit mode. Do not change first item and change 'pick' expressions with 'squash' in front of other commits.See following picture
+
+![](https://drive.google.com/file/d/0ByHapNkRMWToa3ZpNHo3TUFiNlU/view?usp=sharing)
+
+When you finish, press 'ESC' to enter command mode and type ':', 'w' and 'q' to save(w) your changes and quit (q). 
+GIT rebases your changes and opens another windows to modify your commit comments. 
+
+![](https://drive.google.com/file/d/0ByHapNkRMWToS3RaaUk0OC1oRTQ/view?usp=sharing)
+
+In that windows, you can change your comments. You can delete comments except first one and you can write a clean explanation in the first commit's comment. 
+
+![](https://drive.google.com/file/d/0ByHapNkRMWToa3dyM1I3VG93MFU/view?usp=sharing)
+
+After you finish your modification on comments. You can type 'ESC', ':', 'w' and 'q' to save and exit to complete squash.
+
+
+
