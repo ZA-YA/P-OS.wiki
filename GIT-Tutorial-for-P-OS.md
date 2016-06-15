@@ -3,7 +3,7 @@ GIT is an advanced versioning tools and provides many advanced features to simpl
 P-OS developers are free to use all features of GIT but P-OS suggests to follow below instructions to manage your code and contribute on P-OS. It also simplifies integration of newbies in GIT. 
 
 ### 1. Get P-OS Code Base (Repository)
-First of all, you need to get code repository. You can use _git clone command_ (**git clone <REMOTE_REPO_URL>**) to clone P-OS repository from Remote to your local.
+First of all, you need to get code repository. You can use _git clone_  command to clone P-OS repository from Remote to your local.
     
     > git clone https://github.com/p-os/P-OS.git
 
