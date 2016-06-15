@@ -78,6 +78,8 @@ For our example, we have three commits so command should be
 
 When you call this command, git opens a window. 
 
+<a href="http://tinypic.com?ref=21461w6" target="_blank"><img src="http://i68.tinypic.com/21461w6.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 ![](http://i68.tinypic.com/21461w6.png)
 
 In that window, you will see your commits. In that editor, type 'i' to pass edit mode. Do not change first item and change 'pick' expressions with 'squash' in front of other commits.See following picture
