@@ -129,4 +129,6 @@ P-OS uses Code Collaborator tool to review code changes in Pull Request. Develop
 
 ----
 
+**Finally**
+
 If repository master, agree with your changes and your changes passed all tests, he/she merges commit into master branch and deletes your remote branch. 
