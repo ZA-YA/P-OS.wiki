@@ -78,7 +78,7 @@ For our example, we have three commits so command should be
 
 When you call this command, git opens a window. 
 
-![](https://drive.google.com/file/d/0ByHapNkRMWToWFh3cjY0YjZyWjg/view?usp=sharing)
+![](http://i68.tinypic.com/21461w6.png)
 
 In that window, you will see your commits. In that editor, type 'i' to pass edit mode. Do not change first item and change 'pick' expressions with 'squash' in front of other commits.See following picture
 
