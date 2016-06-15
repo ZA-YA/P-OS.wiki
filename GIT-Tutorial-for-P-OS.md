@@ -38,7 +38,8 @@ For example if you create a branch for Isssue 56 in GitHub Issues page, branch n
 
 You created your new up-to-date branch and you can work in that branch for your modifications. 
 
-### 3. Commits Your Changes
+### 3. Commit Your Changes
+
 When you finished or want to save your changes in your local branch, you need to commit your changes. You can use _git commit_ command with -am parameters to commit your changes (-a : git add -m : message)
 
     > git commit -am "Your Commit Message"
@@ -55,6 +56,7 @@ git commit -am "T-37 : Adaptive Task Scheduler Implementation"
 
 ------
 
+**3.1 Squash (Merge multiple commits into single commit) Commits**
 You may want to commit your changes for internal your steps like step1, step2 ... 
 And when you completed your effort, you should (P-OS especially wants that for clean mainline) merge all of your internal steps into single commit before push to remote. 
 
@@ -93,5 +95,20 @@ In that windows, you can change your comments. You can delete comments except fi
 
 After you finish your modification on comments. You can type 'ESC', ':', 'w' and 'q' to save and exit to complete squash.
 
+Your commits are merged into single commit. 
 
+### 4. Push Your Local Changes to Remote
+If you completed your effort, you can push your local changes to remote using _git push_ command
+
+**IMP **: Please select same names for local and remote branches. 
+
+    > git push origin <LOCAL_BRANCH_NAME>:<REMOTE_BRANCH_NAME>
+
+Example, if you push T-37 branch to remote, you need to use _git push origin T-37:T-37_
+
+If you did not creat remote repository before, when you push your local to remote, git creates remote repository automaticaly. You can push your sequential commits using git push command. 
+
+You might push your local changes to remote before but you might do additional changes and you merged into single commit so your local and remote branches commits are differantiated. In this case, you can force remote to be sync with your local branch. Just use _--force_ parameter in git push. It removes different commits and puts your final local commit to remote.  
+
+    > git push origin <LOCAL>:<REMOTE> --force
 
