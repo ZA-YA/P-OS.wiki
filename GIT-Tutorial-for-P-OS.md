@@ -49,8 +49,30 @@ When you finished or want to save your changes in your local branch, you need to
     
     "T-<TicketNo> : <Your Commit Message>"
 
-Example    git commit -am "T-37 : Adaptive Task Scheduler Implementation"
+For example if you branch name is T-37 and your commit message is 'Adaptive Task Scheduler Implementation' your comment should be like following
 
-For example if you create a branch for Isssue 56 in GitHub Issues page, branch name must be T-56)
+git commit -am "T-37 : Adaptive Task Scheduler Implementation"
 
 ------
+
+You may want to commit your changes for internal your steps like step1, step2 ... 
+And when you completed your effort, you should (P-OS especially wants that for clean mainline) merge all of your internal steps into single commit before push to remote. 
+
+Example
+
+    git commit -am "T-999 : Initial implementation for Ticket 999"
+
+    git commit -am "T-999 : Comments are added"
+
+    git commit -am "T-999 : Unittest are implemented"
+
+In above case, you will have tree commits (you can use gitk tool to see commits) and you need to merge into single commit. To do that, you can squash commits using _git rebase -i_ (i : interactive) command. 
+
+    > git rebase -i HEAD~<Num of commits to be merged> 
+
+For our example, we have three commits so command should be
+
+    > git rebase -i HEAD~3
+
+When you call this command, git opens a window. 
+
