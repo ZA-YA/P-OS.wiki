@@ -120,5 +120,13 @@ Now, your changes are in remote and you can create a Pull Request in GithHub GUI
 ### 4. Code Review ARs. 
 P-OS uses Code Collaborator tool to review code changes in Pull Request. Developer have to fix code review bugs and commands. When developer fixed all of them, 
  a. Commits changes first in local branch (Section 3)
- b. Push commit which includes fixes to remote branch. **[IMP]** Please do not squash commits until code review completed. 
+ b. Push commit which includes fixes to remote branch. **[IMP]** Please do not squash commits until code review is completed just push new commits otherwise code collaborator tool cannot differantiate changes in squashed commits and does not update code review
  c. When fixes pushed to remote, Code Collaborator tool automatically updates code review and shows changes. If reviewers do not agree with changes or they added new bugs/comments, developer should repeat step from a until review is completed. 
+ d. Until Code Review completed, you probably push several commits about fixes but this commits and we dont need to see these commits. For a clean code repository, you need to squash your commits (including fixes) into single commit for clean record. For squash please see section 3.1 Squash (Merge multiple commits into single commit) Commits, above. 
+ e. After squash, you have a final and clean commit, and just push your commit using to remote using --force parameters if you squashed. 
+
+    > git push origin <LOCAL>:<REMOTE> --force
+
+----
+
+If repository master, agree with your changes and your changes passed all tests, he/she merges commit into master branch and deletes your remote branch. 
