@@ -12,7 +12,7 @@ When you clone a git repository, a **local master** branch is created and tracks
 Now, go to directory and start to use repository. 
 
 ### 2. Create a new branch.
-When you need to modify P-OS code base, you need to create a new branch. P-OS suggests to branch from master branches this is because at the end of effort, new branch will be merged to master branch and to avoid conflicts or extra efforts, branches should be created from master branch. 
+When you need to modify P-OS code base, you need to create a new branch. P-OS suggests to branch from master branch this is because at the end of effort, new branch will be merged to master branch and to avoid conflicts or extra efforts, branches should be created from master branch. 
 To do, please checkout master branch first, 
     
     > git checkout master
