@@ -78,22 +78,20 @@ For our example, we have three commits so command should be
 
 When you call this command, git opens a window. 
 
-<a href="http://tinypic.com?ref=21461w6" target="_blank"><img src="http://i68.tinypic.com/21461w6.png" border="0" alt="Image and video hosting by TinyPic"></a>
-
-![](http://i68.tinypic.com/21461w6.png)
+<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
 
 In that window, you will see your commits. In that editor, type 'i' to pass edit mode. Do not change first item and change 'pick' expressions with 'squash' in front of other commits.See following picture
 
-![](https://drive.google.com/file/d/0ByHapNkRMWToa3ZpNHo3TUFiNlU/view?usp=sharing)
+<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
 
 When you finish, press 'ESC' to enter command mode and type ':', 'w' and 'q' to save(w) your changes and quit (q). 
 GIT rebases your changes and opens another windows to modify your commit comments. 
 
-![](https://drive.google.com/file/d/0ByHapNkRMWToS3RaaUk0OC1oRTQ/view?usp=sharing)
+<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
 
 In that windows, you can change your comments. You can delete comments except first one and you can write a clean explanation in the first commit's comment. 
 
-![](https://drive.google.com/file/d/0ByHapNkRMWToa3dyM1I3VG93MFU/view?usp=sharing)
+<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
 
 After you finish your modification on comments. You can type 'ESC', ':', 'w' and 'q' to save and exit to complete squash.
 
