@@ -76,4 +76,4 @@ For our example, we have three commits so command should be
 
 When you call this command, git opens a window. 
 
-![Squash 1](https://drive.google.com/file/d/0ByHapNkRMWToWFh3cjY0YjZyWjg/view?usp=sharing)
+![Squash 1](https://drive.google.com/a/muratcakmak.net/file/d/0ByHapNkRMWToWFh3cjY0YjZyWjg/view?pref=2&pli=1)
