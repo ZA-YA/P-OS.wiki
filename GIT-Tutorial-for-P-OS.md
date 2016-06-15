@@ -1,4 +1,4 @@
-GIT is a advanced versioning tools and provides many advanced features to simplify version management. 
+GIT is an advanced versioning tools and provides many advanced features to simplify version management. 
 
 P-OS developers are free to use all features of GIT but P-OS suggests to follow below instructions to manage your code and contribute on P-OS. It also simplifies integration of newbies in GIT. 
 
