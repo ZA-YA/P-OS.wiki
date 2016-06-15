@@ -82,16 +82,16 @@ When you call this command, git opens a window.
 
 In that window, you will see your commits. In that editor, type 'i' to pass edit mode. Do not change first item and change 'pick' expressions with 'squash' in front of other commits.See following picture
 
-<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
+<a href="https://i.imgsafe.org/1a65346561.png" target="_blank"><img src="https://i.imgsafe.org/1a65346561.png" border="0"></a>
 
 When you finish, press 'ESC' to enter command mode and type ':', 'w' and 'q' to save(w) your changes and quit (q). 
 GIT rebases your changes and opens another windows to modify your commit comments. 
 
-<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
+<a href="https://i.imgsafe.org/1a684868ae.png" target="_blank"><img src="https://i.imgsafe.org/1a684868ae.png" border="0"></a>
 
 In that windows, you can change your comments. You can delete comments except first one and you can write a clean explanation in the first commit's comment. 
 
-<a href="https://i.imgsafe.org/1a57d9cd0b.png" target="_blank"><img src="https://i.imgsafe.org/1a57d9cd0b.png" border="0"></a>
+<a href="https://i.imgsafe.org/1a6a87d2b6.png" target="_blank"><img src="https://i.imgsafe.org/1a6a87d2b6.png" border="0"></a>
 
 After you finish your modification on comments. You can type 'ESC', ':', 'w' and 'q' to save and exit to complete squash.
 
