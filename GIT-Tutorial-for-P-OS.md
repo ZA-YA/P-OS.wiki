@@ -125,6 +125,7 @@ P-OS uses Code Collaborator tool to review code changes in Pull Request. Develop
 * d. Until Code Review completed, you probably push several commits about fixes but this commits and we dont need to see these commits. For a clean code repository, you need to squash your commits (including fixes) into single commit for clean record. For squash please see section 3.1 Squash (Merge multiple commits into single commit) Commits, above. 
 * e. After squash, you have a final and clean commit, and just push your commit using to remote using --force parameters if you squashed. 
 
+
     > git push origin <LOCAL>:<REMOTE> --force
 
 ----
