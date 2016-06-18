@@ -29,8 +29,17 @@ Your comment must start with following prefix
     
     | T-<TicketNo>   ; example if ticket no is 999 your comment must be like that git commit -am "T-999 : My Comments"  
 
-Everything is not finished yet. While you are developing your code, the other superheros merged their codes to master branch. You have to get all of them. 
+Everything is not finished yet. While you are developing your code, another superheros might merge their codes to master branch. You have to get all of them. 
 
     > git pull --rebase origin master
 
-Haha, you have conflicts? Solve them and try again. You solved them
+Haha, you have conflicts? Solve them and try again. 
+
+You might commit new things to solve issue but we do not want to see a lot of commits for a ticket. 
+Merge all your changes into single commit using git squash (Come on, we cannot write everything here, go to https://github.com/p-os/P-OS/wiki/GIT-Tutorial-for-P-OS and see section 3.1 and come back when you done) 
+
+You are the Gollum for us which keeps ring and you have to give ring us to save middle earth. But we need to validate your ring so put it in a remote branch. 
+
+    > git push origin <LOCAL_BRANCH>:<REMOTE BRANCH>
+
+We are so sorry, we lied, you still have a long way. 
