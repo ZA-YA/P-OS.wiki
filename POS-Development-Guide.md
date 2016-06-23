@@ -64,7 +64,7 @@ Olympus Gods use Code Collaborator tool to review your code and adds review link
 
 ![CC](https://ek8whxe.cloudimg.io/s/cdn/x/https://www.gitbook.com/content/book/p-os/p-os/CC.png?v=15.1.0)
 
-When gods adds bugs or comments, you have to fix all of them. 
+When gods add bugs or comments, you have to fix all of them. 
  - Commit in Local (git commit -am "Comment about code review fixes!")
  - Push to remote  (git push origin <LOCAL_BRANCH>:<REMOTE_BRANCH>)
 
