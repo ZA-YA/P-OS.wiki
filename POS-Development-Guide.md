@@ -4,7 +4,7 @@ You need to get P-OS code base first.
 
     > get clone https://github.com/p-os/P-OS.git
 
-Come on, you can not change our master branch. Create your own
+Come on, you can not change our master branch. Create your own branch
 
     > git checkout -b <NEW_BRANCH_NAME>
 
