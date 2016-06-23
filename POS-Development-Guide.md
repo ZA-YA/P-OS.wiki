@@ -68,7 +68,7 @@ When gods add bugs or comments, you have to fix all of them.
  - Commit in Local (git commit -am "Comment about code review fixes!")
  - Push to remote  (git push origin <LOCAL_BRANCH>:<REMOTE_BRANCH>)
 
-Gods update code review automatically when you push fixes to your commit. Do not squash fix commits until code review done. 
+Gods update code review automatically when you push fixes to your remote branch. Do not squash fix commits until code review done. 
 
 Good boy, you done whatever gods want. As a gift, Gods closed your code review. 
 
