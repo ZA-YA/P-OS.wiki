@@ -18,7 +18,7 @@ P-OS has infrastructures for Continuous Integration and uses CI tools which high
 P-OS just follows general and well-known Computer Science approaches which generally ignored in Embedded Systems. Embedded Systems may have limited resources but it does not mean high level approaches can not be applied.  
 P-OS is designed Layered and Modular. All relations between modules are definite. You do not see any hardware dependent code or static dependency in kernel.  
 P-OS allows you to add different types of components or modules by implementing common interfaces like Object Oriented Programming. 
-P-OS allows you to use Kernel or Drivers separately. You can use only Drivers in your single thread projects. 
+P-OS allows you to use Kernel or Drivers separately. You can use only Drivers in your single thread or bare-metal firmware.  
 
 ### P-OS is Highly Optimized
 P-OS is highly optimized for limited embedded systems. 
