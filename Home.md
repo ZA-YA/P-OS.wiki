@@ -8,7 +8,7 @@ In this way, P-OS provides adaptive and fair services using feedback's in closed
 
 **Simulation Support**
 
-P-OS supports HW simulations to develop embedded code on your PC like as a Desktop Application. It breaks HW dependency and HW limitations during development. Run your embedded code wherever you want and use unlimited resources of Desktop Application Development. 
+P-OS provides HW simulations to develop embedded code on your PC like as a Desktop Application. It breaks HW dependency and HW limitations during development. Run your embedded code wherever you want and use unlimited resources of Desktop Application Development. 
 
 ### P-OS is Stable
 Stability is must for P-OS and validation phase starts with the projects itself. 
